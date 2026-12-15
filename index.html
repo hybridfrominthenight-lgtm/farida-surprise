@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для Фариды ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffc2dc);color:#8d315b;overflow-x:hidden}
+.card{width:min(100%,520px);padding:36px 26px;text-align:center;background:#ffffffd9;border:1px solid #fff;border-radius:28px;box-shadow:0 16px 50px #b84c7a25;position:relative}
+.small{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#bd7192}h1{font-size:42px;margin:12px 0;color:#d84f88}.heart{font-size:35px;animation:pulse 1.5s infinite}p{font-size:18px;line-height:1.7}.message{margin:24px 0;padding:20px;background:#fff2f7;border-radius:18px}
+button{border:0;border-radius:30px;padding:14px 22px;background:#e85b96;color:white;font-size:16px;cursor:pointer;box-shadow:0 7px 18px #e85b9640}button:active{transform:scale(.98)}#surprise{display:none;margin-top:20px;color:#d84f88;font-weight:bold}
+.float{position:fixed;bottom:-40px;font-size:24px;opacity:.55;animation:rise 9s linear infinite;pointer-events:none}@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}@keyframes pulse{50%{transform:scale(1.15)}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="small">маленький сюрприз для</div>
+<h1>Фарида</h1>
+<div class="heart">❤️</div>
+<p>Этот сайт — с теплом для тебя</p>
+<div class="message"><p>Милая, я всегда с тобой. Я тебя всегда поддерживаю и уважаю тебя. Ради тебя на всё готов♥️ Этот сайт я сам создал, ради тебя милая моя Фари)</p></div>
+<button onclick="document.getElementById('surprise').style.display='block'">Открыть маленький сюрприз</button>
+<div id="surprise">Пусть у тебя будет много поводов улыбаться! 💞</div>
+</div>
+<script>
+for(let i=0;i<18;i++){let h=document.createElement('div');h.className='float';h.textContent='♥';h.style.left=Math.random()*100+'%';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(16+Math.random()*20)+'px';document.body.appendChild(h)}
+</script>
+</body>
+</html>
