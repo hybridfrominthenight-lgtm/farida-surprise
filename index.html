@@ -2,28 +2,72 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Для Фариды ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b102b">
+<title>Для Фариды ♡</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffc2dc);color:#8d315b;overflow-x:hidden}
-.card{width:min(100%,520px);padding:36px 26px;text-align:center;background:#ffffffd9;border:1px solid #fff;border-radius:28px;box-shadow:0 16px 50px #b84c7a25;position:relative}
-.small{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#bd7192}h1{font-size:42px;margin:12px 0;color:#d84f88}.heart{font-size:35px;animation:pulse 1.5s infinite}p{font-size:18px;line-height:1.7}.message{margin:24px 0;padding:20px;background:#fff2f7;border-radius:18px}
-button{border:0;border-radius:30px;padding:14px 22px;background:#e85b96;color:white;font-size:16px;cursor:pointer;box-shadow:0 7px 18px #e85b9640}button:active{transform:scale(.98)}#surprise{display:none;margin-top:20px;color:#d84f88;font-weight:bold}
-.float{position:fixed;bottom:-40px;font-size:24px;opacity:.55;animation:rise 9s linear infinite;pointer-events:none}@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}@keyframes pulse{50%{transform:scale(1.15)}}
+:root{--pink:#ffd6e5;--rose:#f4a8c2;--wine:#4b102b;--gold:#f5d9a6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff2f7;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 15%,#873858 0,#42152d 48%,#210b1b 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 20%,#ffd6e533 0 1px,transparent 2px),radial-gradient(circle at 80% 35%,#fff2f733 0 1px,transparent 2px),radial-gradient(circle at 40% 75%,#f5d9a633 0 1px,transparent 2px);background-size:90px 90px,130px 130px,170px 170px}
+.wrap{width:min(100% - 28px,620px);margin:0 auto;padding:42px 0 60px;text-align:center;position:relative}
+.kicker{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}
+h1{font-size:clamp(42px,11vw,68px);font-weight:normal;margin:13px 0 5px;color:#ffe3ed;text-shadow:0 0 25px #ff9cbe66}
+.subtitle{color:#e9b7ca;font:14px Arial,sans-serif;letter-spacing:1px}
+.panel{margin:28px auto;padding:25px 20px;border:1px solid #f6cbd955;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff08);box-shadow:0 20px 70px #13061066;backdrop-filter:blur(8px)}
+.rose{height:150px;display:grid;place-items:center;font-size:90px;filter:drop-shadow(0 0 22px #ff9cbd88);animation:sway 3.5s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes sway{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-7px)}}
+.note{font-size:18px;line-height:1.8;color:#ffeaf1}
+button{border:1px solid #f6cbd988;border-radius:999px;padding:13px 19px;margin:7px;background:linear-gradient(135deg,#f3a9c4,#c85b83);color:#351021;font-weight:bold;font-size:14px;cursor:pointer;box-shadow:0 8px 24px #16071155}
+button:active{transform:scale(.97)}
+.envelope{font-size:54px;margin:5px 0 15px;cursor:pointer;transition:transform .4s}
+.envelope.open{transform:rotateX(180deg)}
+.hidden{display:none}
+.giftgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.gift{padding:17px 7px;border:1px solid #f6cbd944;border-radius:18px;background:#ffffff0d;cursor:pointer}
+.gift span{display:block;font-size:31px;margin-bottom:8px}
+.gift small{color:#f4c6d7;font:12px Arial,sans-serif}
+.reveal{margin:15px 0 0;padding:16px;border-radius:16px;background:#ffffff12;color:#ffe5ee;line-height:1.7}
+.footer{font:11px Arial,sans-serif;color:#d69ab2;margin-top:25px;letter-spacing:1px}
+.spark{position:fixed;bottom:-30px;pointer-events:none;animation:float 10s linear infinite;opacity:.6}
+@keyframes float{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+@media(max-width:420px){.giftgrid{gap:7px}.gift{padding:14px 4px}.gift small{font-size:10px}}
 </style>
 </head>
 <body>
-<div class="card">
-<div class="small">маленький сюрприз для</div>
-<h1>Фарида</h1>
-<div class="heart">❤️</div>
-<p>Этот сайт — с теплом для тебя</p>
-<div class="message"><p>Милая, я всегда с тобой. Я тебя всегда поддерживаю и уважаю тебя. Ради тебя на всё готов♥️ Этот сайт я сам создал, ради тебя милая моя Фари)</p></div>
-<button onclick="document.getElementById('surprise').style.display='block'">Открыть маленький сюрприз</button>
-<div id="surprise">Пусть у тебя будет много поводов улыбаться! 💞</div>
-</div>
+<main class="wrap">
+  <div class="kicker">маленький особенный сюрприз</div>
+  <h1>Для Фариды</h1>
+  <div class="subtitle">с теплом и самыми добрыми пожеланиями ♡</div>
+  <section class="panel">
+    <div class="rose" aria-label="Роза">🌹</div>
+    <div class="note">Пусть в твоих днях будет больше света, улыбок и приятных неожиданностей.</div>
+  </section>
+  <section class="panel">
+    <div class="kicker">одно письмо для тебя</div>
+    <div class="envelope" id="env">💌</div>
+    <button id="letterBtn">Открыть конверт</button>
+    <div class="reveal hidden" id="letter">Милая, я всегда с тобой. Я тебя всегда поддерживаю и уважаю тебя. Ради тебя на всё готов♥️ Этот сайт я сам создал, ради тебя милая моя Фари)</div>
+  </section>
+  <section class="panel">
+    <div class="kicker">три маленьких подарка</div>
+    <div class="giftgrid">
+      <div class="gift" data-msg="Пусть каждый день расцветает чем-нибудь хорошим. 🌷"><span>🌷</span><small>Цветок</small></div>
+      <div class="gift" data-msg="Ты заслуживаешь много добрых слов и счастливых моментов. ✨"><span>💎</span><small>Кристалл</small></div>
+      <div class="gift" data-msg="Отправляю тебе целую коробочку хорошего настроения! 🎁"><span>🎁</span><small>Сюрприз</small></div>
+    </div>
+    <div class="reveal hidden" id="giftMsg" aria-live="polite"></div>
+  </section>
+  <button id="musicBtn">♫ Включить нежную мелодию</button>
+  <div class="footer">СОЗДАНО С ТЕПЛОМ · ♡</div>
+</main>
 <script>
-for(let i=0;i<18;i++){let h=document.createElement('div');h.className='float';h.textContent='♥';h.style.left=Math.random()*100+'%';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(16+Math.random()*20)+'px';document.body.appendChild(h)}
+const letterBtn=document.getElementById('letterBtn'),letter=document.getElementById('letter'),env=document.getElementById('env');
+letterBtn.addEventListener('click',()=>{letter.classList.toggle('hidden');env.classList.toggle('open');letterBtn.textContent=letter.classList.contains('hidden')?'Открыть конверт':'Закрыть письмо'});
+document.querySelectorAll('.gift').forEach(g=>g.addEventListener('click',()=>{const box=document.getElementById('giftMsg');box.textContent=g.dataset.msg;box.classList.remove('hidden')}));
+let audio=null,playing=false,interval=null;
+document.getElementById('musicBtn').addEventListener('click',()=>{const btn=document.getElementById('musicBtn');if(playing){clearInterval(interval);if(audio)audio.close();playing=false;btn.textContent='♫ Включить нежную мелодию';return}const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx){btn.textContent='Музыка недоступна в этом браузере';return}audio=new Ctx();const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];let i=0;const play=()=>{const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.055,audio.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.65);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.7)};play();interval=setInterval(play,650);playing=true;btn.textContent='Ⅱ Остановить мелодию'});
+for(let i=0;i<16;i++){const s=document.createElement('div');s.className='spark';s.textContent=i%2?'♡':'✦';s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*9)+'s';s.style.fontSize=(12+Math.random()*17)+'px';s.style.color=i%2?'#ffc6dc':'#f5d9a6';document.body.appendChild(s)}
 </script>
 </body>
 </html>
