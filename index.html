@@ -1,77 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#4b102b">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#210d20">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<!-- refresh build: 2026-12-16 -->
-<title>Для Фариды ♡</title>
+<title>Фарида — маленькое чудо ♡</title>
 <style>
-:root{--pink:#ffd6e5;--rose:#f4a8c2;--wine:#4b102b;--gold:#f5d9a6}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:#fff2f7;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 15%,#873858 0,#42152d 48%,#210b1b 100%);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 20%,#ffd6e533 0 1px,transparent 2px),radial-gradient(circle at 80% 35%,#fff2f733 0 1px,transparent 2px),radial-gradient(circle at 40% 75%,#f5d9a633 0 1px,transparent 2px);background-size:90px 90px,130px 130px,170px 170px}
-.wrap{width:min(100% - 28px,620px);margin:0 auto;padding:42px 0 60px;text-align:center;position:relative}
-.kicker{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}
-h1{font-size:clamp(42px,11vw,68px);font-weight:normal;margin:13px 0 5px;color:#ffe3ed;text-shadow:0 0 25px #ff9cbe66}
-.subtitle{color:#e9b7ca;font:14px Arial,sans-serif;letter-spacing:1px}
-.panel{margin:28px auto;padding:25px 20px;border:1px solid #f6cbd955;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff08);box-shadow:0 20px 70px #13061066;backdrop-filter:blur(8px)}
-.rose{height:150px;display:grid;place-items:center;font-size:90px;filter:drop-shadow(0 0 22px #ff9cbd88);animation:sway 3.5s ease-in-out infinite;transform-origin:50% 90%}
-@keyframes sway{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-7px)}}
-.note{font-size:18px;line-height:1.8;color:#ffeaf1}
-button{border:1px solid #f6cbd988;border-radius:999px;padding:13px 19px;margin:7px;background:linear-gradient(135deg,#f3a9c4,#c85b83);color:#351021;font-weight:bold;font-size:14px;cursor:pointer;box-shadow:0 8px 24px #16071155}
-button:active{transform:scale(.97)}
-.envelope{font-size:54px;margin:5px 0 15px;cursor:pointer;transition:transform .4s}
-.envelope.open{transform:rotateX(180deg)}
-.hidden{display:none}
-.giftgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
-.gift{padding:17px 7px;border:1px solid #f6cbd944;border-radius:18px;background:#ffffff0d;cursor:pointer}
-.gift span{display:block;font-size:31px;margin-bottom:8px}
-.gift small{color:#f4c6d7;font:12px Arial,sans-serif}
-.reveal{margin:15px 0 0;padding:16px;border-radius:16px;background:#ffffff12;color:#ffe5ee;line-height:1.7}
-.footer{font:11px Arial,sans-serif;color:#d69ab2;margin-top:25px;letter-spacing:1px}
-.spark{position:fixed;bottom:-30px;pointer-events:none;animation:float 10s linear infinite;opacity:.6}
-@keyframes float{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
-@media(max-width:420px){.giftgrid{gap:7px}.gift{padding:14px 4px}.gift small{font-size:10px}}
+:root{--pink:#ffc5dc;--rose:#f18ab4;--cream:#fff0e8;--dark:#210d20;--wine:#481b3b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#713450 0,#35182f 42%,#160d1b 100%);color:var(--cream);font-family:Georgia,serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.3;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+main{width:min(100% - 30px,720px);margin:auto;position:relative;padding:34px 0 70px;text-align:center}
+.pill{display:inline-block;border:1px solid #ffd6e755;border-radius:99px;padding:8px 14px;color:#ffd5e5;font:10px Arial;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(48px,12vw,82px);font-weight:normal;line-height:1;margin:22px 0 12px;color:#ffe4ee;text-shadow:0 5px 35px #ff9ec655}
+.sub{font:14px/1.7 Arial,sans-serif;color:#e8b9ce;max-width:430px;margin:auto}
+.hero{margin:30px 0 24px;padding:24px 15px 28px;border:1px solid #ffd8e52b;border-radius:30px;background:linear-gradient(145deg,#ffffff16,#ffffff06);box-shadow:0 24px 80px #09050d66;backdrop-filter:blur(8px)}
+.flower{font-size:clamp(76px,20vw,120px);filter:drop-shadow(0 0 24px #ff9ec677);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(4deg)}}
+.hero p{font-size:18px;line-height:1.65;margin:8px auto 0;max-width:470px}
+.section{margin:18px 0;padding:25px 20px;border:1px solid #ffd8e52b;border-radius:26px;background:#ffffff0b;box-shadow:0 15px 45px #09050d44}
+.eyebrow{font:10px Arial;letter-spacing:3px;text-transform:uppercase;color:#f3b6cf}
+h2{font-size:27px;font-weight:normal;margin:10px 0 16px;color:#ffe0eb}
+button{font: bold 13px Arial;letter-spacing:.3px;color:#38172d;background:linear-gradient(135deg,#ffd7e6,#e98bb3);border:0;border-radius:99px;padding:14px 20px;margin:6px;cursor:pointer;box-shadow:0 8px 24px #0d061044;transition:transform .2s}
+button:active{transform:scale(.96)}
+.letter{max-width:500px;margin:18px auto 0;padding:18px;border-radius:18px;background:#ffe8f014;border:1px solid #ffd6e533;line-height:1.8;color:#ffe6ef}
+.hide{display:none!important}
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gift{min-height:125px;border:1px solid #ffd6e533;border-radius:20px;background:linear-gradient(160deg,#ffffff15,#ffffff07);color:#ffe7f0;padding:16px 5px;cursor:pointer;transition:.25s}
+.gift:hover{transform:translateY(-4px);background:#ffffff1c}
+.gift b{display:block;font-size:38px;margin-bottom:10px}.gift span{font:11px Arial;color:#f6c4d8}
+.giftout{margin:16px auto 0;min-height:52px;line-height:1.7;color:#ffe1ed}
+.edit{overflow:hidden;padding:0;text-align:left}
+.scene{min-height:230px;display:grid;place-items:center;position:relative;background:linear-gradient(160deg,#3c1b3d,#a34d75 58%,#ed9bb6);isolation:isolate}
+.scene:before,.scene:after{content:"";position:absolute;border-radius:50%;background:#ffe5ed22;filter:blur(2px);z-index:-1}
+.scene:before{width:180px;height:180px;left:-40px;top:20px}.scene:after{width:240px;height:240px;right:-70px;bottom:-110px}
+.sceneart{font-size:76px;text-shadow:0 8px 25px #260d2b66;animation:float 4s infinite}
+.scenequote{padding:20px 18px 22px;text-align:center}.scenequote strong{display:block;font-size:22px;font-weight:normal;color:#ffe0eb;margin-bottom:7px}.scenequote p{font:13px/1.7 Arial;color:#eac4d4;margin:0}
+.dots{display:flex;justify-content:center;gap:7px;margin:14px}.dot{width:7px;height:7px;border-radius:50%;background:#ffffff55}.dot.active{background:#ffd4e5;box-shadow:0 0 10px #ffd4e5}
+.controls{display:flex;justify-content:center;flex-wrap:wrap;margin-top:10px}
+footer{padding:25px 0 0;color:#c78ba8;font:10px Arial;letter-spacing:2px}
+.heart{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:rise 9s linear forwards;color:#ffc5dc99}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:420px){main{width:min(100% - 22px,720px)}.section{padding:22px 14px}.gift{min-height:115px}.gift b{font-size:32px}}
 </style>
 </head>
 <body>
-<main class="wrap">
-  <div class="kicker">маленький особенный сюрприз</div>
-  <h1>Для Фариды</h1>
-  <div class="subtitle">с теплом и самыми добрыми пожеланиями ♡</div>
-  <section class="panel">
-    <div class="rose" aria-label="Роза">🌹</div>
-    <div class="note">Пусть в твоих днях будет больше света, улыбок и приятных неожиданностей.</div>
+<main>
+  <div class="pill">♡ небольшой сюрприз ♡</div>
+  <h1>Фарида</h1>
+  <p class="sub">Этот маленький уголок интернета сделан специально для тебя.<br>Пусть он подарит тебе улыбку ✨</p>
+
+  <section class="hero">
+    <div class="flower">🌹</div>
+    <p>Иногда даже маленький знак внимания может сделать день чуточку светлее.</p>
   </section>
-  <section class="panel">
-    <div class="kicker">одно письмо для тебя</div>
-    <div class="envelope" id="env">💌</div>
-    <button id="letterBtn">Открыть конверт</button>
-    <div class="reveal hidden" id="letter">Милая, я всегда с тобой. Я тебя всегда поддерживаю и уважаю тебя. Ради тебя на всё готов♥️ Этот сайт я сам создал, ради тебя милая моя Фари)</div>
+
+  <section class="section">
+    <div class="eyebrow">для тебя есть письмо</div>
+    <h2>Открой конверт 💌</h2>
+    <div style="font-size:54px;margin:4px">✉️</div>
+    <button id="openLetter">Открыть письмо</button>
+    <div class="letter hide" id="letter">Фарида, желаю тебе побольше счастливых моментов, искренних улыбок и исполнения желаний. Спасибо за наше общение и за хорошие моменты. Надеюсь, этот небольшой сюрприз поднимет тебе настроение. ♡</div>
   </section>
-  <section class="panel">
-    <div class="kicker">три маленьких подарка</div>
-    <div class="giftgrid">
-      <div class="gift" data-msg="Пусть каждый день расцветает чем-нибудь хорошим. 🌷"><span>🌷</span><small>Цветок</small></div>
-      <div class="gift" data-msg="Ты заслуживаешь много добрых слов и счастливых моментов. ✨"><span>💎</span><small>Кристалл</small></div>
-      <div class="gift" data-msg="Отправляю тебе целую коробочку хорошего настроения! 🎁"><span>🎁</span><small>Сюрприз</small></div>
+
+  <section class="section">
+    <div class="eyebrow">нажми на каждый</div>
+    <h2>Три подарочка 🎁</h2>
+    <div class="gifts">
+      <button class="gift" data-text="🌷 Виртуальный букет! Пусть вокруг всегда будет красота."><b>💐</b><span>Букет</span></button>
+      <button class="gift" data-text="💎 Кристалл удачи! Пусть сегодня тебе во всём везёт."><b>💎</b><span>На удачу</span></button>
+      <button class="gift" data-text="🎀 Коробочка радости! Внутри — целая порция хорошего настроения."><b>🎀</b><span>Сюрприз</span></button>
     </div>
-    <div class="reveal hidden" id="giftMsg" aria-live="polite"></div>
+    <div class="giftout" id="giftOut" aria-live="polite">Выбери подарок — он откроется ✨</div>
   </section>
-  <button id="musicBtn">♫ Включить нежную мелодию</button>
-  <div class="footer">СОЗДАНО С ТЕПЛОМ · ♡</div>
+
+  <section class="section edit">
+    <div class="scene"><div class="sceneart" id="sceneArt">🌙</div></div>
+    <div class="scenequote"><strong id="sceneTitle">Маленький момент</strong><p id="sceneText">Пусть даже обычный день станет немного волшебным.</p></div>
+    <div class="dots"><i class="dot active"></i><i class="dot"></i><i class="dot"></i></div>
+    <div class="controls"><button id="prev">← Назад</button><button id="next">Следующий кадр →</button></div>
+  </section>
+  <footer>СДЕЛАНО С ТЕПЛОМ ДЛЯ ФАРИДЫ · ♡</footer>
 </main>
 <script>
-const letterBtn=document.getElementById('letterBtn'),letter=document.getElementById('letter'),env=document.getElementById('env');
-letterBtn.addEventListener('click',()=>{letter.classList.toggle('hidden');env.classList.toggle('open');letterBtn.textContent=letter.classList.contains('hidden')?'Открыть конверт':'Закрыть письмо'});
-document.querySelectorAll('.gift').forEach(g=>g.addEventListener('click',()=>{const box=document.getElementById('giftMsg');box.textContent=g.dataset.msg;box.classList.remove('hidden')}));
-let audio=null,playing=false,interval=null;
-document.getElementById('musicBtn').addEventListener('click',()=>{const btn=document.getElementById('musicBtn');if(playing){clearInterval(interval);if(audio)audio.close();playing=false;btn.textContent='♫ Включить нежную мелодию';return}const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx){btn.textContent='Музыка недоступна в этом браузере';return}audio=new Ctx();const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];let i=0;const play=()=>{const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.055,audio.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.65);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.7)};play();interval=setInterval(play,650);playing=true;btn.textContent='Ⅱ Остановить мелодию'});
-for(let i=0;i<16;i++){const s=document.createElement('div');s.className='spark';s.textContent=i%2?'♡':'✦';s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*9)+'s';s.style.fontSize=(12+Math.random()*17)+'px';s.style.color=i%2?'#ffc6dc':'#f5d9a6';document.body.appendChild(s)}
+const open=document.getElementById('openLetter'),letter=document.getElementById('letter');
+open.addEventListener('click',()=>{letter.classList.toggle('hide');open.textContent=letter.classList.contains('hide')?'Открыть письмо':'Свернуть письмо'});
+document.querySelectorAll('.gift').forEach(b=>b.addEventListener('click',()=>{document.getElementById('giftOut').textContent=b.dataset.text}));
+const frames=[['🌙','Маленький момент','Пусть даже обычный день станет немного волшебным.'],['🌸','Цвети и сияй','Пусть впереди будет много добрых новостей и красивых мгновений.'],['✨','Ты заслуживаешь хорошего','Пусть мечты постепенно превращаются в приятную реальность.']];
+let frame=0;function show(){document.getElementById('sceneArt').textContent=frames[frame][0];document.getElementById('sceneTitle').textContent=frames[frame][1];document.getElementById('sceneText').textContent=frames[frame][2];document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===frame))}
+document.getElementById('next').addEventListener('click',()=>{frame=(frame+1)%frames.length;show()});document.getElementById('prev').addEventListener('click',()=>{frame=(frame+frames.length-1)%frames.length;show()});
+setInterval(()=>{const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♡':'✦';h.style.left=Math.random()*100+'vw';h.style.fontSize=(13+Math.random()*18)+'px';h.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),12000)},850);
 </script>
 </body>
 </html>
