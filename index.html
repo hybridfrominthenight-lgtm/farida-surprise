@@ -92,6 +92,57 @@ const frames=[['🌙','Маленький момент','Пусть даже о�
 let frame=0;function show(){document.getElementById('sceneArt').textContent=frames[frame][0];document.getElementById('sceneTitle').textContent=frames[frame][1];document.getElementById('sceneText').textContent=frames[frame][2];document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===frame))}
 document.getElementById('next').addEventListener('click',()=>{frame=(frame+1)%frames.length;show()});document.getElementById('prev').addEventListener('click',()=>{frame=(frame+frames.length-1)%frames.length;show()});
 setInterval(()=>{const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♡':'✦';h.style.left=Math.random()*100+'vw';h.style.fontSize=(13+Math.random()*18)+'px';h.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),12000)},850);
-</script>
+
+// Оригинальная нежная мелодия — запускается только после нажатия.
+let audioCtx = null, musicPlaying = false, musicTimer = null;
+const notes = [
+  [523.25,0.34],[659.25,0.34],[783.99,0.52],[659.25,0.34],
+  [587.33,0.34],[523.25,0.62],[440.00,0.34],[523.25,0.34],
+  [659.25,0.52],[587.33,0.34],[523.25,0.34],[493.88,0.68],
+  [440.00,0.34],[493.88,0.34],[523.25,0.62],[392.00,0.72]
+];
+function musicNote(freq, start, duration, volume=0.075) {
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = 'sine';
+  osc.frequency.setValueAtTime(freq, start);
+  gain.gain.setValueAtTime(0.0001, start);
+  gain.gain.exponentialRampToValueAtTime(volume, start + 0.035);
+  gain.gain.setValueAtTime(volume, start + Math.max(0.04,duration-0.09));
+  gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+  osc.connect(gain); gain.connect(audioCtx.destination);
+  osc.start(start); osc.stop(start + duration + 0.02);
+}
+function playMusicPhrase() {
+  let t = audioCtx.currentTime + 0.08;
+  notes.forEach(([freq,dur],i) => {
+    musicNote(freq,t,dur);
+    if (i % 4 === 0) musicNote(freq/2,t,dur*1.7,0.025);
+    t += dur + 0.075;
+  });
+  return (t - audioCtx.currentTime + 0.2) * 1000;
+}
+const musicBtn = document.getElementById('musicBtn');
+const musicStatus = document.getElementById('musicStatus');
+musicBtn.addEventListener('click', async () => {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  await audioCtx.resume();
+  if (musicPlaying) {
+    musicPlaying = false;
+    clearTimeout(musicTimer);
+    musicBtn.textContent = '▶ Включить музыку';
+    musicStatus.textContent = 'Мелодия на паузе ♡';
+    return;
+  }
+  musicPlaying = true;
+  musicBtn.textContent = 'Ⅱ Выключить музыку';
+  musicStatus.textContent = 'Мелодия играет для тебя ♡';
+  const loop = () => {
+    if (!musicPlaying) return;
+    musicTimer = setTimeout(loop, playMusicPhrase());
+  };
+  loop();
+});
+\n</script>
 </body>
 </html>
